@@ -34,7 +34,7 @@ herdr = "0.9.5"
 jq = "1.8.2"
 # kubectl finds the plugin only as kubectl-krew
 "github:kubernetes-sigs/krew" = { version = "0.5.0", bin = "kubectl-krew" }
-lazygit = "0.66.3"
+lazygit = "0.67.0"
 neovim = "0.12.7"
 ripgrep = "15.2.0"
 sops = "3.13.3"
