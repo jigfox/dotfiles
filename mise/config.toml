@@ -39,7 +39,7 @@ neovim = "0.13.0"
 ripgrep = "16.0.0"
 sops = "3.13.3"
 starship = "1.28.0"
-yq = "4.54.3"
+yq = "4.55.1"
 zoxide = "0.11.0"
 
 [env]
