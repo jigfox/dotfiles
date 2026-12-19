@@ -18,3 +18,9 @@ INOVEX_GITLAB_HOST = "INOVEX_GITLAB_HOST"
 "~/Library/Application Support/zen/Profiles/inovex/chrome/userChrome.css" = { source = "../home/zen/userChrome.css", variants = [{ os = "macos" }] }
 "~/Library/Application Support/zen/Profiles/inovex/chrome/userContent.css" = { source = "../home/zen/userContent.css", variants = [{ os = "macos" }] }
 "~/Library/Application Support/zen/Profiles/inovex/chrome/accent.css" = { source = "../home/zen/accent-inovex.css", variants = [{ os = "macos" }] }
+
+# synapse, the CLI of the inovex AI gateway (https://gateway.inovex.ai/docs/synapse.html):
+# its download needs the inovex login and the script is internal, so it is a tracked
+# file (encrypted, private history repo) instead of an externals.toml download;
+# `synapse update` replaces it in place and the watcher saves the new version
+"~/.local/bin/synapse" = { mode = "track", encrypt = true }
