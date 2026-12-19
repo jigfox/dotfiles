@@ -233,8 +233,10 @@ run = [
 "~/.config/work/bin/opencode" = { source = "scripts/agent" }
 
 # ~/src/github.com is a sandboxed agent root too (opencode, API key in its fnox.toml)
-"~/src/github.com/mise.toml" = { source = "../home/config/work/mise.toml" }
-"~/src/github.com/mise.local.toml" = { source = "../home/src/github.com/mise.local.toml" }
+# copies, not links: paranoid mode cannot trust a config reached through a link
+# inside a project (run `mise trust` here again after an apply changes them)
+"~/src/github.com/mise.toml" = { source = "../home/config/work/mise.toml", mode = "copy" }
+"~/src/github.com/mise.local.toml" = { source = "../home/src/github.com/mise.local.toml", mode = "copy" }
 "~/src/github.com/fnox.toml" = { source = "../home/src/github.com/fnox.toml" }
 
 "~/.default-npm-packages" = { source = "../home/default-npm-packages" }
