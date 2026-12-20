@@ -9,6 +9,7 @@
   "prConcurrentLimit": 5,
   "prHourlyLimit": 2,
   "platformAutomerge": false,
+  "gitIgnoredAuthors": ["41898282+github-actions[bot]@users.noreply.github.com"],
   "mise": {
     "managerFilePatterns": ["/(^|/)mise\\.toml$/", "/^mise/config(\\.[^/]+)?\\.toml$/"]
   },
@@ -23,11 +24,6 @@
       "matchUpdateTypes": ["minor", "patch"],
       "minimumReleaseAge": "3 days",
       "minimumReleaseAgeBehaviour": "timestamp-optional"
-    },
-    {
-      "description": "downloads in externals.toml are reviewed: the checksum commit comes from the validate workflow, which GitHub doesn't run checks for again",
-      "matchManagers": ["custom.regex"],
-      "automerge": false
     }
   ],
   "customManagers": [
