@@ -6,12 +6,12 @@
 
 # app icons for sketchybar, font and name -> glyph map from the same release
 ["~/.config/sketchybar/icon_map.sh"]
-url = "https://github.com/kvndrsslr/sketchybar-app-font/releases/download/v3.0.54/icon_map.sh"
+url = "https://github.com/kvndrsslr/sketchybar-app-font/releases/download/v3.0.55/icon_map.sh"
 sha256 = "79277001027c4a6312469df0e85bc14e1b1001ff565b2c2bde3840fc499af764"
 os = "macos"
 
 ["~/Library/Fonts/sketchybar-app-font.ttf"]
-url = "https://github.com/kvndrsslr/sketchybar-app-font/releases/download/v3.0.54/sketchybar-app-font.ttf"
+url = "https://github.com/kvndrsslr/sketchybar-app-font/releases/download/v3.0.55/sketchybar-app-font.ttf"
 sha256 = "e9d61673eaa614a01951234061c84347667eaec6e875251adb6e844b09b5bd0a"
 os = "macos"
 
