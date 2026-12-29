@@ -7,12 +7,12 @@
 # app icons for sketchybar, font and name -> glyph map from the same release
 ["~/.config/sketchybar/icon_map.sh"]
 url = "https://github.com/kvndrsslr/sketchybar-app-font/releases/download/v3.0.58/icon_map.sh"
-sha256 = "8cbd3fffc256ce4132ea48f4b58e7d069eace7366e75db996820a231f6a8ad3b"
+sha256 = "d8b3f726b837a2e364dcc8f21874993dcd0fa1a0fe0db0e000c86a766576656d"
 os = "macos"
 
 ["~/Library/Fonts/sketchybar-app-font.ttf"]
 url = "https://github.com/kvndrsslr/sketchybar-app-font/releases/download/v3.0.58/sketchybar-app-font.ttf"
-sha256 = "4caa429de81cc196bdebc5dd66101cddfb2e33e81af4639676af4c03b123cd05"
+sha256 = "09ba698bbbf5a40003a01c7b2d1142a869010e188081819ed2f4482334987c7a"
 os = "macos"
 
 # Tridactyl native messenger (lets Tridactyl in Zen read ~/.config/tridactyl/tridactylrc),
